@@ -1,0 +1,11 @@
+﻿{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.smartstreamlabs.sbwpersistentwrecks.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "sbwpersistentwrecks.refmap.json",
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
