@@ -15,7 +15,11 @@ java {
 }
 
 sourceSets.main {
-    java.srcDir(rootProject.file("common/src/main/java"))
+    java {
+        srcDir(rootProject.file("common/src/main/java"))
+        // Fabric-only persistent-data bridge; NeoForge has Entity#getPersistentData()
+        exclude("com/smartstreamlabs/sbwpersistentwrecks/mixin/EntityPersistentDataMixin.java")
+    }
 }
 
 neoForge {

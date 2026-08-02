@@ -23,7 +23,11 @@ java {
 }
 
 sourceSets.main {
-    java.srcDir(rootProject.file("common/src/main/java"))
+    java {
+        srcDir(rootProject.file("common/src/main/java"))
+        // Fabric-only persistent-data bridge; Forge has Entity#getPersistentData()
+        exclude("com/smartstreamlabs/sbwpersistentwrecks/mixin/EntityPersistentDataMixin.java")
+    }
 }
 
 minecraft {

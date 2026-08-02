@@ -31,12 +31,12 @@ public final class SbwpwWreckData {
     }
 
     public static CompoundTag root(Entity entity) {
-        return entity.getPersistentData().getCompound(ROOT);
+        return SbwpwEntityData.getPersistentData(entity).getCompound(ROOT);
     }
 
     public static CompoundTag getOrCreateRoot(Entity entity) {
-        CompoundTag tag = entity.getPersistentData().getCompound(ROOT);
-        entity.getPersistentData().put(ROOT, tag);
+        CompoundTag tag = SbwpwEntityData.getPersistentData(entity).getCompound(ROOT);
+        SbwpwEntityData.getPersistentData(entity).put(ROOT, tag);
         return tag;
     }
 
